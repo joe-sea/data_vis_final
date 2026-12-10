@@ -1,0 +1,7 @@
+data/
+.Rproj.user/
+.Rhistory
+rsconnect/
+
+#ignoring
+data/anes_timeseries_cdf_stata_20260205.dta

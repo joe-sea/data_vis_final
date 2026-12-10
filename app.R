@@ -42,7 +42,7 @@ saveRDS(anes, here("data", "anes_slim.rds"))
 # names here must match the party3 labels in the data wrangling step above
 pal_party <- c("Democrat (1-3 on 7pt)" = "deepskyblue3", "Independent" = "mediumpurple3",
                "Republican (5-7 on 7pt)" = "firebrick")
-pal_other <- c("darkorchid4", "darkorange4", "dodgerblue4", "darkolivegreen4", "firebrick4", "wheat4")
+pal_other <- c("darkorchid3", "orange2", "dodgerblue3", "darkolivegreen3", "firebrick3", "wheat4")
 group_choices <- c("Everyone" = "all", "Age group" = "age_f", "Generation" = "generation",
                    "Party" = "party3", "Education level" = "educ_f", "Gender" = "gender_f",
                    "Race / ethnicity" = "race_f")

@@ -1,0 +1,33 @@
+---
+title: "Additional Information"
+subtitle: |
+  | Final Project 
+  | Data Visualization (STAT 302)
+author: "JOSIE INTHAM"
+pagetitle: "Additional Information JOSIE INTHAM"
+date: today
+
+format:
+  html:
+    toc: true
+    toc-location: left
+    embed-resources: true
+    link-external-newwindow: true
+    fig-dpi: 300
+
+execute:
+  warning: false
+
+from: markdown+emoji 
+reference-location: margin
+citation-location: margin
+---
+
+# Additional Information
+
+American National Election Studies. (2026). ANES Time Series Cumulative Data File (February 5, 2026 version) [Data set and codebook]. [https://electionstudies.org/data-center/anes-time-series-cumulative-data-file/](https://electionstudies.org/data-center/anes-time-series-cumulative-data-file/)
+
+Big businesses have never been bigger.  Everyday people feel the effects of big-oil, big-pharma, big-tech.  Tracking the big business thermometer question from the ANES cumulative dataset reveals how attitudes have evolved over time.  Overall, Americans have gotten "colder" on big business.  Users see the overall cooling trend before they manually stratify in order to see group differences.  This app also allows the user to explore different demographic identities, unsurprisingly, younger people are leading the negative view.  Right now, more educated people on average also have a "colder" feeling on big business, although this hasn't always been the case.  A few historical annotations also provide background. I chose to start with historical annotations unchecked in case the user wants to guess where events occurred.  Although I did not weigh this sample to make it nationally representative, it still provides an glimpse into how Americans have thought about big business over time.
+
+
+

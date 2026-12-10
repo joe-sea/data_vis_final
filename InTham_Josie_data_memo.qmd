@@ -1,0 +1,99 @@
+---
+title: "Data Memo"
+subtitle: |
+  | Final Project 
+  | Data Visualization (STAT 302)
+author: "JOSIE INTHAM"
+pagetitle: "Data Memo JOSIE INTHAM"
+date: today
+
+format:
+  html:
+    toc: true
+    toc-location: left
+    embed-resources: true
+    link-external-newwindow: true
+    fig-dpi: 300
+
+execute:
+  warning: false
+
+from: markdown+emoji 
+reference-location: margin
+citation-location: margin
+---
+
+## Data source
+
+Identify and describe your data source or sources --- citations would be appropriate. Citations will typically include links to the data source.
+
+::: {.callout-tip icon="false"}
+
+## Response
+
+Citation: American National Election Studies. 2025. ANES 2024 Time Series Study Full Release [dataset and documentation]. August 8, 2025 version. www.electionstudies.org
+[www.electionstudies.org/data-center/2024-time-series-study/](https://electionstudies.org/data-center/2024-time-series-study/) 
+
+This is a large-scale United States voter survey conducted before and after the 2024 presidential election, by the American National Election Studies (ANES).  There are 1700+ variables in this dataset and ten thousand interviews conducted, with the vast majority of answers coded to numbers.   
+
+:::
+
+## Why this data
+
+The reason for your choice of data. Is it interesting to you? Challenging? Is this part of a larger research project? State any questions of interest that might be motivating your choice of data. Include any other motivations or background that you believe to be relevant.
+
+In general, we are asking you to tell us what sorts of questions you are trying to answer or what story you are trying to convey. Maybe you are just exploring a topic that is interesting to you and you are prospecting for a story to tell and that is okay too.
+
+::: {.callout-tip icon="false"}
+
+## Response
+
+I am a political science major, and one of the reasons I'm pursuing the data science minor is because data science is so important for poli sci research.  Understanding an electorate is the dream of many political scientists and interest groups, and the sampling method of particular study is pretty respected. There are all kinds of survey and demographic questions asked in this study that I can choose from, which makes this dataset big and compliated, but it is already very clean, which makes things simpler. 
+
+I am using this dataset already for my R sequence final, but I have reviewed the standards for academic integrity and will ensure that I am producing unique work for each class.  This will be easy given how many variables there are in this dataset; for example: I could focus on environmental concerns in my work for one class and attitudes about race and DEI in the other class.  The R sequence would like to see me wrangle data a bit, while this class finds it "completely reasonable to pick a dataset that is highly processed for this project," so I may recycle the work I do with weights (which are provided as a variable in the dataset) but my visualizations will be different and I will address different research angles / topics in both classes.  
+
+Please let me know if this sounds okay; I've talked to the R sequence professors and am also completely willing to submit both final projects to both classes to ensure transparency, etc! 
+
+:::
+
+## Visualization plan
+
+Share your plan for visualizing the data. Are you going with a presentation and static graphics, presentation with a mix animated and static graphics, or will you attempt to build an app/dashboard? 
+
+This is just an initial plan and you don't have to stick to it.
+
+::: {.callout-tip icon="false"}
+
+## Response
+
+I will attempt to build an app / dashboard!  But will pivot to static graphics if they make more sense with my data.  I'm anticipating a lot of means / standard error bars type work rather than scatterplots or lines of best fit.  Map work might be fun as well, given that they have voters from all 50 states. 
+
+:::
+
+## Initial data issues
+
+Have you been able to download the data and read it into R? If not, where are you getting stuck?
+
+Have you been able to examine the data a little? If yes, have you spotted any potential issues like difficult data wrangling or data quality issues such as a significant amount of missing data?
+
+::: {.callout-tip icon="false"}
+
+## Response
+
+Yes!  Literally no values are missing because the interviewers are instructed to code non-answers as negative numbers.  The only data that are not values are the state abbreviations, user id, and a few others.  That still leaves 1000+ clean, value coded columns.  Pawing through the codebook (which is like 200 pages) is a pain, but I'll survive. 
+
+:::
+
+## Misc
+
+Students are encourage to add any other information that they think would be useful to communicate about their data and their plan.
+
+If are seeking permission to work with a partner or partners then you should indicate it at the top of this memo (add a new section). Should include how you plan to work together or why working together makes sense for the project.
+
+::: {.callout-tip icon="false"}
+
+## Response
+
+Working solo.  I hope using the same dataset for the R sequence final and here will be okay! I think the combination of two finals here will make a great resume addition. 
+
+:::
